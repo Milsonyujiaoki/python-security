@@ -1,0 +1,17 @@
+[project]
+name = "python-security"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "dnspython>=2.8.0",
+    "httpx>=0.28.1",
+    "lxml>=6.1.1",
+    "pwntools>=4.15.0",
+    "requests>=2.34.2",
+    "rich>=15.0.0",
+    "scapy>=2.7.0",
+    "typer>=0.26.4",
+]
